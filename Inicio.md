@@ -1,1 +1,14 @@
+![image](https://user-images.githubusercontent.com/87982355/174274129-affac435-800b-4d5e-97f0-383f903d6e95.png)
+***
+
 Bienvenidos a la Wiki de Damm DevOps Gitflow.
+
+En esta Wiki se explicará la metodología Gitflow a la que obliga el uso combinado de las tres Github Actions:
+
+[https://github.com/devops-damm-es/branch-naming-restriction](https://github.com/devops-damm-es/branch-naming-restriction)
+
+[https://github.com/devops-damm-es/pull-request-restriction](https://github.com/devops-damm-es/pull-request-restriction)
+
+[https://github.com/devops-damm-es/hotfix-branch-merge](https://github.com/devops-damm-es/hotfix-branch-merge)
+
+Para tal efecto, empezaremos explicando brevemente qué es Gitflow y en qué casos está recomendado
