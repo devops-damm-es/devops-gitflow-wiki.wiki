@@ -6,6 +6,8 @@ En la metodología Gitflow, los orígenes y destinos de las Pull Requests son mu
 
 * De la rama "develop" a la rama por defecto (normalmente denominada "main" o "master")
 
+![image](https://user-images.githubusercontent.com/87982355/174604769-d5dd26e2-fc06-4993-ba61-3e8fb283cb8e.png)
+
 * De la rama "release/XXX" a la rama por defecto (normalmente denominada "main" o "master")
 
 * De la rama "hotfix/XXX" a la rama por defecto (normalmente denominada "main" o "master")
