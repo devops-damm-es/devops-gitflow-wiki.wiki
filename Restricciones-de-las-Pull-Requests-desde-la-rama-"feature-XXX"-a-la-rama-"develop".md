@@ -1,0 +1,1 @@
+Con la finalidad de resolver cualquier conflicto de merge antes de incorporar cambios a la rama "develop"
