@@ -4,4 +4,12 @@ Por tanto, si se intenta realizar una Pull Request desde "feature/XXX" a "develo
 
 ![image](https://user-images.githubusercontent.com/87982355/174618695-c6783f66-fd75-44a6-aad1-4e9856331dce.png)
 
-Aparecerá el siguiente error
+Aparecerá el siguiente error en la Pull Request:
+
+![image](https://user-images.githubusercontent.com/87982355/174621118-fe60ae4b-94f2-4cbc-b2ff-45e71cf5ae0c.png)
+
+Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request restriction / Verify Giflow pull request restriction (pull_request_restriction)":
+
+![image](https://user-images.githubusercontent.com/87982355/174621481-27cee1c8-fd76-45a8-9d18-0c6ae29f1396.png)
+
+Aparece el mensaje "Pull request is not allowed: Source branch has commits behind target branch.
