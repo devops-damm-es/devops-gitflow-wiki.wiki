@@ -13,3 +13,5 @@ En la metodología Gitflow, los orígenes y destinos de las Pull Requests son mu
 ![image](https://user-images.githubusercontent.com/87982355/174606041-dfa4c027-e2b5-4e1c-8ed0-c954c15a460c.png)
 
 * De la rama "hotfix/XXX" a la rama por defecto (normalmente denominada "main" o "master")
+
+![image](https://user-images.githubusercontent.com/87982355/174607572-6b6e62ff-a031-4905-8769-2a58716cf6fc.png)
