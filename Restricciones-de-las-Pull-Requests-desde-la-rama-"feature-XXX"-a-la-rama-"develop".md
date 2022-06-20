@@ -1,4 +1,4 @@
-Con la finalidad de resolver cualquier conflicto de merge antes de incorporar cambios a la rama "develop", es imprescindible que la rama "feature/XXX" incorpore todos los cambios actuales de "develop" (realizando un merge con origen "develop" y destino "feature/XXX").
+Con la finalidad de resolver cualquier conflicto de merge (o de desarrollo) antes de incorporar cambios a la rama "develop", es imprescindible que la rama "feature/XXX" incorpore todos los cambios actuales de "develop" (realizando un merge con origen "develop" y destino "feature/XXX").
 
 Por tanto, si se intenta realizar una Pull Request desde "feature/XXX" a "develop" sin que la rama de feature tenga todos los cambios de develop:
 
@@ -12,4 +12,6 @@ Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request
 
 ![image](https://user-images.githubusercontent.com/87982355/174621481-27cee1c8-fd76-45a8-9d18-0c6ae29f1396.png)
 
-Aparece el mensaje "Pull request is not allowed: Source branch has commits behind target branch.
+Aparece el mensaje "Pull request is not allowed: Source branch has commits behind target branch".
+
+Para solventar tal situación, se debe realizar un merge con origen "develop" y destino "feature/XXX", tal y como aparece en el siguiente diagrama:
