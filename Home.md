@@ -9,6 +9,6 @@ En esta Wiki se explicará la metodología Gitflow a la que obliga el uso combin
 * [https://github.com/devops-damm-es/pull-request-restriction](https://github.com/devops-damm-es/pull-request-restriction)
 * [https://github.com/devops-damm-es/hotfix-branch-merge](https://github.com/devops-damm-es/hotfix-branch-merge)
 
-Para tal efecto, empezaremos explicando brevemente [[qué es Gitflow y en qué casos está recomendado|¿Qué es Gitflow y en qué casos está recomendado?]] (hay mucha información por internet y no merece la pena profundizar) y sus [[beneficios|Beneficios de Gitflow]], siguiendo por, entrando ya en materia, con la [[nomenclatura de ramas|Nomenclatura de ramas]].
+Para tal efecto, empezaremos explicando brevemente [[qué es Gitflow y en qué casos está recomendado|¿Qué es Gitflow y en qué casos está recomendado?]] (hay mucha información por internet y no merece la pena profundizar) y sus [[beneficios|Beneficios de Gitflow]], siguiendo por, entrando ya en materia, la [[nomenclatura de ramas|Nomenclatura de ramas]].
 
 A continuación, se explicará el concepto de [[solicitud de incorporación de cambios (o Pull Request)|Solicitud de incorporación de cambios (o Pull request)]] (también existe infinidad de información por internet).
