@@ -13,4 +13,4 @@ Para tal efecto, empezaremos explicando brevemente [[qué es Gitflow y en qué c
 
 A continuación, se explicará el concepto de [[solicitud de incorporación de cambios (o Pull Request)|Solicitud de incorporación de cambios (o Pull request)]] (también existe infinidad de información por internet).
 
-En la metodología Gitflow, las Pull Requests tienen una serie de orígenes y destinos definidos.
+En la metodología Gitflow, las Pull Requests tienen una serie de [[orígenes y destinos definidos|Orígenes y destinos de las Pull Requests]].
