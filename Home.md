@@ -15,4 +15,4 @@ A continuación, se explicará el concepto de [[solicitud de incorporación de c
 
 En la metodología Gitflow, las Pull Requests tienen una serie de [[orígenes y destinos definidos|Orígenes y destinos de las Pull Requests]].
 
-De cara a mantener la rama develop lo más estable posible, las Github Actions mantienen una serie de restricciones.
+De cara a mantener la rama develop lo más estable posible, las Github Actions mantienen una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "feature/XXX" a la rama "develop"]].
