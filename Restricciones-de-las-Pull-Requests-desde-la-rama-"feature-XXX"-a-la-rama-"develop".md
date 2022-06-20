@@ -15,3 +15,5 @@ Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request
 Aparece el mensaje "Pull request is not allowed: Source branch has commits behind target branch".
 
 Para solventar tal situación, se debe realizar un merge con origen "develop" y destino "feature/XXX", tal y como aparece en el siguiente diagrama:
+
+![image](https://user-images.githubusercontent.com/87982355/174622956-1ecd28d1-f38d-4067-b1e4-bc1067f5ae80.png)
