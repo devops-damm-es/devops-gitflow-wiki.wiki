@@ -21,4 +21,4 @@ La rama "develop" normalmente será utilizada para desplegarse en entornos de in
 
 Una vez que en la rama "develop" están todos los desarrollos previstos de un Sprint (o de un proyecto o evolutivo, etc.) se debe realizar una rama de "release/XXX" para poder desplegar en los entornos de preproducción (o UAT o QA, en función de la metodología de test que se realice). 
 
-Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen una serie de restricciones en las Pull Requests controladas por las Github Actions.
+Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen una serie de [[restricciones en las Pull Requests|Restricciones de las Pull Requests desde la rama "release XXX" a la rama por defecto (normalmente denominada "main" o "master")]] controladas por las Github Actions.
