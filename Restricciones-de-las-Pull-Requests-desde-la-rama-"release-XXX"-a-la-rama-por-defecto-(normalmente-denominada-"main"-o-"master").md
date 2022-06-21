@@ -13,3 +13,5 @@ Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request
 ![image](https://user-images.githubusercontent.com/87982355/174801337-0863a90b-f63b-4733-8afe-125647c0e255.png)
 
 Aparece el mensaje "Pull request is not allowed: Release branch has commits that not in develop branch".
+
+Si el commit se considera importante y se debe al desarrollo, se recomienda crear una rama "feature/XXX" a partir de la rama "release/XXX" y seguir el ciclo de Gitflow.
