@@ -15,4 +15,10 @@ A continuación, se explicará el concepto de [[solicitud de incorporación de c
 
 En la metodología Gitflow, las Pull Requests tienen una serie de [[orígenes y destinos definidos|Orígenes y destinos de las Pull Requests]].
 
-De cara a mantener la rama develop lo más estable posible, las Github Actions mantienen una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "feature/XXX" a la rama "develop"]].
+De cara a mantener la rama "develop" lo más estable posible, las Github Actions mantienen una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "feature/XXX" a la rama "develop"]].
+
+La rama "develop" normalmente será utilizada para desplegarse en entornos de integración (o INT). Esta rama, por su naturaleza, está recibiendo desarrollos de forma regular.
+
+Una vez que en la rama "develop" están todos los desarrollos previstos de un Sprint (o de un proyecto o evolutivo, etc.) se debe realizar una rama de "release/XXX" para poder desplegar en los entornos de preproducción (o UAT o QA, en función de la metodología de test que se realice). 
+
+Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen una serie de restricciones controladas por las Github Actions.
