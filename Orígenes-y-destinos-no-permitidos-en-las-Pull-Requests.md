@@ -9,3 +9,9 @@ Por tanto, las combinaciones siguientes no están permitidas:
 En el caso de realizar una Pull Request con alguna de las combinaciones anteriores, aparecerá el siguiente error en la Pull Request:
 
 ![image](https://user-images.githubusercontent.com/87982355/174976041-0e6c91dd-c608-4014-8f65-de4cd905a067.png)
+
+Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request restriction / Verify Giflow pull request restriction (pull_request_restriction)":
+
+![image](https://user-images.githubusercontent.com/87982355/174976212-999ffdfa-bbe5-4da2-984b-07b97aac34d7.png)
+
+Aparece el mensaje "Pull request is not allowed: Git pull request between source and target branches is not allowed".
