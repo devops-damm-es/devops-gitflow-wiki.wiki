@@ -11,7 +11,7 @@ En esta Wiki se explicará la metodología Gitflow a la que obliga el uso combin
 
 Para tal efecto, empezaremos explicando brevemente [[qué es Gitflow y en qué casos está recomendado|¿Qué es Gitflow y en qué casos está recomendado?]] (hay mucha información por internet y no merece la pena profundizar) y sus [[beneficios|Beneficios de Gitflow]], siguiendo por, entrando ya en materia, la [[nomenclatura de ramas|Nomenclatura de ramas]] (controladas por las Github Actions).
 
-En el caso que se realice una subida de una rama que no cumpla la nomenclatura, las Github Actions se encargarán de borrar del repositorio Git remoto la rama, manteniendo en local la rama, para poderla renombrar o descartar.
+En el caso que se realice una subida de una rama que no cumpla la nomenclatura, las Github Actions se encargarán de borrar del repositorio Git remoto la rama, manteniendo la rama en el repositorio Git local, donde se podrá renombrar o descartar. La rama no podrá volver a subirse al quedar invalidada.
 
 A continuación, se explicará el concepto de [[solicitud de incorporación de cambios (o Pull Request)|Solicitud de incorporación de cambios (o Pull request)]] (también existe infinidad de información por internet).
 
