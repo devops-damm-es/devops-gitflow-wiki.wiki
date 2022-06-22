@@ -10,3 +10,7 @@ Los pasos que realizan las Github Actions al detectar un merge de una rama "hotf
 Por tanto, pasamos de éste escenario:
 
 ![image](https://user-images.githubusercontent.com/87982355/175027764-ebc7a6c2-8888-4284-a1c3-9305138873e9.png)
+
+A éste otro escenario:
+
+![image](https://user-images.githubusercontent.com/87982355/175030510-1dcc73e0-3dd2-4e2f-a5cb-7c38ecdd85e7.png)
