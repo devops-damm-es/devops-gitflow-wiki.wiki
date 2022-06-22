@@ -14,3 +14,9 @@ Por tanto, pasamos de éste escenario:
 A éste otro escenario:
 
 ![image](https://user-images.githubusercontent.com/87982355/175030510-1dcc73e0-3dd2-4e2f-a5cb-7c38ecdd85e7.png)
+
+Las Pull Requests con destino la rama de "develop" pasan a tener como destino la rama "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]".
+
+Por tanto, partiendo de la siguiente Pull Request:
+
+![image](https://user-images.githubusercontent.com/87982355/175039251-6d663c8a-ab09-41c4-b5ab-7ff4463b6c77.png)
