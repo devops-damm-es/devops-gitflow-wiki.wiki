@@ -6,4 +6,6 @@ Por tanto, las combinaciones siguientes no están permitidas:
 * De "hotfix/XXX" a "develop"
 * De la rama por defecto (normalmente denominada "main" o "master") a "develop"
 
-En el caso de realizar
+En el caso de realizar una Pull Request con alguna de las combinaciones anteriores, aparecerá el siguiente error en la Pull Request:
+
+![image](https://user-images.githubusercontent.com/87982355/174976041-0e6c91dd-c608-4014-8f65-de4cd905a067.png)
