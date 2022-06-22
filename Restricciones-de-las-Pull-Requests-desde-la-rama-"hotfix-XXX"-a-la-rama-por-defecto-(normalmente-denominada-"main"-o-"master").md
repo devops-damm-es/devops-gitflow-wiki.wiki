@@ -1,0 +1,1 @@
+Con la finalidad de resolver cualquier conflicto de merge (o de desarrollo)
