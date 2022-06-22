@@ -23,7 +23,7 @@ Por tanto, partiendo de la siguiente Pull Request:
 
 La Pull Request se actualiza de la siguiente forma:
 
-* TODO: Imagen
+![image](https://user-images.githubusercontent.com/87982355/175041127-0ba2e0d0-7f91-46eb-867a-9b89efdd7f43.png)
 
 Por otro lado, las Pull Requests con origen una rama de "release/XXX" y destino la rama por defecto pasan a dar un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
 
