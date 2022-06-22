@@ -27,4 +27,6 @@ Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen un
 
 Y, para ir finalizado, nos queda la rama por defecto (normalmente denominada "main" o "master"), donde el compilado del código fuente contenido debe ser el mismo código que hay en producción (en el caso que el código fuente deba compilarse).
 
-La rama por defecto permite Pull Requests desde ramas "release/XXX", "develop" o "hotfix/XXX". Esta última, con una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "hotfix/XXX" a la rama por defecto (normalmente denominada "main" o "master")]] gestionadas por las Github Actions.
+La rama por defecto permite Pull Requests desde las ramas "release/XXX", "develop" o "hotfix/XXX". Esta última, con una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "hotfix/XXX" a la rama por defecto (normalmente denominada "main" o "master")]] gestionadas por las Github Actions.
+
+En la metodología Gitflow la rama "develop" siempre debe contener todos los desarrollos de la rama por defecto, junto con el desarrollo pendiente. Y, para poder cumplir esta premisa, cuando se realiza un merge desde "hotfix/XXX" a la rama por defecto, las Github Actions realizan una maniobra para poder cumplirla.
