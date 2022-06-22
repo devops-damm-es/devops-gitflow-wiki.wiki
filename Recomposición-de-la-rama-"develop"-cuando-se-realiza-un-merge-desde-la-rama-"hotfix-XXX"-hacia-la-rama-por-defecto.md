@@ -20,3 +20,17 @@ Las Pull Requests con destino la rama de "develop" pasan a tener como destino la
 Por tanto, partiendo de la siguiente Pull Request:
 
 ![image](https://user-images.githubusercontent.com/87982355/175039251-6d663c8a-ab09-41c4-b5ab-7ff4463b6c77.png)
+
+La Pull Request se actualiza de la siguiente forma:
+
+* TODO: Imagen
+
+Por otro lado, las Pull Requests con origen una rama de "release/XXX" y destino la rama por defecto pasan a dar un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
+
+Entonces, partiendo de la siguiente Pull Request:
+
+![image](https://user-images.githubusercontent.com/87982355/175039922-6c4695d1-a50f-4805-8103-aca431be34a4.png)
+
+La Pull Request queda de la siguiente forma:
+
+* TODO: Imagen
