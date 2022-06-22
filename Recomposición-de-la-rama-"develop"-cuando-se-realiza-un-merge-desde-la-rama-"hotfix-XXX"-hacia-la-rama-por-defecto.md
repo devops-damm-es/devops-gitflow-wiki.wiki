@@ -33,4 +33,4 @@ Entonces, partiendo de la siguiente Pull Request:
 
 La Pull Request queda de la siguiente forma:
 
-* TODO: Imagen
+![image](https://user-images.githubusercontent.com/87982355/175041545-22222e79-b0ad-4104-87ce-794fbe69e661.png)
