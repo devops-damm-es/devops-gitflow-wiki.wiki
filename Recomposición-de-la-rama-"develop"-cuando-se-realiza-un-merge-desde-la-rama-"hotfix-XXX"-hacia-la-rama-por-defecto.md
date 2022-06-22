@@ -34,3 +34,11 @@ Entonces, partiendo de la siguiente Pull Request:
 La Pull Request queda de la siguiente forma:
 
 ![image](https://user-images.githubusercontent.com/87982355/175041545-22222e79-b0ad-4104-87ce-794fbe69e661.png)
+
+TODO Y, aunque resolvamos el error mergeando desde la rama por defecto hasta la rama de "release/XXX", seguirá apareciendo un error (TODO):
+
+![image](https://user-images.githubusercontent.com/87982355/175046614-692b199d-e32a-4ee6-8bbf-90cf8729882f.png)
+
+Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request restriction / Verify Giflow pull request restriction (pull_request_restriction)":
+
+![image](https://user-images.githubusercontent.com/87982355/175046838-70580b1c-5396-47e9-97c9-7e098d58a023.png)
