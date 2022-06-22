@@ -15,3 +15,5 @@ Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request
 ![image](https://user-images.githubusercontent.com/87982355/174976212-999ffdfa-bbe5-4da2-984b-07b97aac34d7.png)
 
 Aparece el mensaje "Pull request is not allowed: Git pull request between source and target branches is not allowed".
+
+Por otro lado, si que se permite realizar Pull Requests entre features o entre hotfixes.
