@@ -4,6 +4,9 @@ Esta tarea de recomposición de la rama "develop" la realiza automáticamente la
 
 Los pasos que realizan las Github Actions al detectar un merge de una rama "hotfix/XXX" en la rama por defecto son:
 
-* Renombra la actual rama "develop" a "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]"
-* Crea una nueva rama "develop" a partir de la rama por defecto
+* Renombrar la actual rama "develop" a "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]"
+* Crear una nueva rama "develop" a partir de la rama por defecto
 
+Por tanto, pasamos de éste escenario:
+
+![image](https://user-images.githubusercontent.com/87982355/175027764-ebc7a6c2-8888-4284-a1c3-9305138873e9.png)
