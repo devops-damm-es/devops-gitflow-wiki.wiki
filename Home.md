@@ -21,6 +21,9 @@ De cara a mantener la rama "develop" lo más estable posible, las Github Actions
 
 La rama "develop" normalmente será utilizada para desplegarse en entornos de integración (o INT). Esta rama, por su naturaleza, está recibiendo desarrollos de forma regular.
 
-Una vez que en la rama "develop" están todos los desarrollos previstos de un Sprint (o de un proyecto o evolutivo, etc.) se debe realizar una rama de "release/XXX" para poder desplegar en los entornos de preproducción (PRE o UAT o QA, en función de la metodología de test que se realice). 
+Una vez que en la rama "develop" están todos los desarrollos previstos de un Sprint (o de un proyecto, o de evolutivo, etc.) se debe realizar una rama de "release/XXX" para poder desplegar en los entornos de preproducción (PRE o UAT o QA, en función de la metodología de test que se realice). 
 
 Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen una serie de [[restricciones en las Pull Requests|Restricciones de las Pull Requests desde la rama "release XXX" a la rama por defecto (normalmente denominada "main" o "master")]] controladas por las Github Actions.
+
+Y, para ir finalizado, nos queda la rama por defecto (normalmente denominada "main" o "master"), donde el compilado del código fuente contenido debe ser el mismo código que hay en producción (en el caso que el código fuente deba compilarse).
+
