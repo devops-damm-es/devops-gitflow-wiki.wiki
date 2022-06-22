@@ -27,3 +27,4 @@ Igual que en las ramas de "feature/XXX", las ramas de "release/XXX" mantienen un
 
 Y, para ir finalizado, nos queda la rama por defecto (normalmente denominada "main" o "master"), donde el compilado del código fuente contenido debe ser el mismo código que hay en producción (en el caso que el código fuente deba compilarse).
 
+La rama por defecto permite Pull Requests desde ramas "release/XXX", "develop" o "hotfix/XXX". Esta última, con una serie de restricciones gestionadas por las Github Actions.
