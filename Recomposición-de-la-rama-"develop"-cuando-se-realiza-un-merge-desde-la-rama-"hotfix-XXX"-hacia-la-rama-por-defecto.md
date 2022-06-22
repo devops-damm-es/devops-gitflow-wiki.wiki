@@ -1,0 +1,1 @@
+Cuando se realiza un merge desde la rama "hotfix/XXX" hacia la rama por defecto (normalmente denonimada "main" o "master"), es necesario recomponer la rama "develop" para que siga conteniendo todos los desarrollos de la rama por defecto.
