@@ -29,6 +29,15 @@ La Pull Request se actualiza de la siguiente forma:
 
 # ¿En qué situación quedan las ramas de "release/XXX"?
 
+Hay dos situaciones:
+
+* Ramas de "release/XXX" cuyos commits estén incluidos dentro de la rama por defecto actual.
+* Ramas de "release/XXX" que partan de desarrollos nuevos incluidos en "develop" pero no mergeados en la rama por defecto.
+
+Para el primer caso, las ramas de "release/XXX" no quedarán afectadas.
+
+Para el segundo caso, las ramas de "release/XXX" no podrán incorporarse a la rama por defecto actual y deberán
+
 Por otro lado, las Pull Requests con origen una rama de "release/XXX" y destino la rama por defecto pasan a dar un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
 
 Entonces, partiendo de la siguiente Pull Request:
