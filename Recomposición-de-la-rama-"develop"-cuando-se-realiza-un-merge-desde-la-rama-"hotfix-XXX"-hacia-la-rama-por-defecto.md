@@ -7,6 +7,8 @@ Los pasos que realizan las Github Actions al detectar un merge de una rama "hotf
 * Renombrar la actual rama "develop" a "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]"
 * Crear una nueva rama "develop" a partir de la rama por defecto
 
+La intención de crear la rama "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]" es para dejar claro que los desarrollos anteriormente probados y que ya estaban en develop deben integrarse con la nueva rama develop y verificar así su compatibilidad de merge y de funcionalidad.
+
 Por tanto, pasamos de éste escenario:
 
 ![image](https://user-images.githubusercontent.com/87982355/175027764-ebc7a6c2-8888-4284-a1c3-9305138873e9.png)
@@ -24,6 +26,8 @@ Por tanto, partiendo de la siguiente Pull Request:
 La Pull Request se actualiza de la siguiente forma:
 
 ![image](https://user-images.githubusercontent.com/87982355/175041127-0ba2e0d0-7f91-46eb-867a-9b89efdd7f43.png)
+
+# ¿En qué situación quedan las ramas de "release/XXX"?
 
 Por otro lado, las Pull Requests con origen una rama de "release/XXX" y destino la rama por defecto pasan a dar un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
 
