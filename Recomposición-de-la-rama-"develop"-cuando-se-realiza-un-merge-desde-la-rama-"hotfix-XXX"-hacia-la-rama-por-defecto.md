@@ -36,9 +36,9 @@ Hay dos situaciones:
 
 Para el primer caso, las ramas de "release/XXX" no quedarán afectadas.
 
-Para el segundo caso, las ramas de "release/XXX" no podrán incorporarse a la rama por defecto actual y deberán
+Para el segundo caso, las ramas de "release/XXX" no podrán incorporarse a la rama por defecto actual y deberán reconstruirse a partir de la nueva rama de develop y la rama "feature/Develop_branch_until_hotfix_[XXX]_[marca de fecha/hora]".
 
-Por otro lado, las Pull Requests con origen una rama de "release/XXX" y destino la rama por defecto pasan a dar un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
+En todo caso, si se realizase una Pull Request con origen una rama de "release/XXX" del segundo caso y destino la rama por defecto, se mostraría un error al no incorporar el nuevo desarrollo mergeado en la rama por defecto.
 
 Entonces, partiendo de la siguiente Pull Request:
 
@@ -48,7 +48,7 @@ La Pull Request queda de la siguiente forma:
 
 ![image](https://user-images.githubusercontent.com/87982355/175041545-22222e79-b0ad-4104-87ce-794fbe69e661.png)
 
-TODO Y, aunque resolvamos el error mergeando desde la rama por defecto hasta la rama de "release/XXX", seguirá apareciendo un error (TODO):
+Y, aún intentado resolver el error desde la rama por defecto hasta la rama de "release/XXX", seguirá apareciendo un error:
 
 ![image](https://user-images.githubusercontent.com/87982355/175046614-692b199d-e32a-4ee6-8bbf-90cf8729882f.png)
 
