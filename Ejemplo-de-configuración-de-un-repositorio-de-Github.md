@@ -50,7 +50,7 @@ Para añadir las tres Github Actions:
 * Añadir los ficheros siguientes a la carpeta raíz ".github/workflows" (Generar las carpetas si no están generadas):
   * [branch-naming-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/branch-naming-restriction.yml)
   * [hotfix-branch-merge.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/hotfix-branch-merge.yml)
-
+  * [pull-request-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/pull-request-restriction.yml)
 
 # Configuración de las reglas de protección de las ramas
 
