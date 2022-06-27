@@ -51,19 +51,19 @@ Se deberán configurar las siguientes reglas de protección en las siguientes ra
 
 ## Rama "develop"
 
-* Branch name pattern: develop*
-* Require a pull request before merging: Si
-* Require approvals: Si
-* Required number of approvals before merging: 1
-* Dismiss stale pull request approvals when commits are pushed: Si
-* Require review from Code Owners: No
-* Require status checks to pass before merging: Si
-* Require branches to be up to date before merging: Si
-* Search for status checks in the last week for this repository: Verify Gitflow pull request restriction
-* Require conversation resolution before merging: Si
-* Require signed commits: No
-* Require linear history: No (Desactivado)
-* Require deployments to succeed before merging: No
-* Include administrators: No
-* Allow force pushes: No
-* Allow deletions: No
+* Branch name pattern: _develop*_
+* Require a pull request before merging: _Si_
+* Require approvals: _Si_
+* Required number of approvals before merging: _1_
+* Dismiss stale pull request approvals when commits are pushed: _Si_
+* Require review from Code Owners: _No_
+* Require status checks to pass before merging: _Si_
+* Require branches to be up to date before merging: _Si_
+* Search for status checks in the last week for this repository: _Verify Gitflow pull request restriction_
+* Require conversation resolution before merging: _Si_
+* Require signed commits: _No_
+* Require linear history: _No (Desactivado)_
+* Require deployments to succeed before merging: _No_
+* Include administrators: _No_
+* Allow force pushes: _No_
+* Allow deletions: _No_
