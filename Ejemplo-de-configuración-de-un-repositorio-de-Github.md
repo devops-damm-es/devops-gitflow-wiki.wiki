@@ -12,6 +12,17 @@ Debe aparecer el siguiente icono en el listado de opciones (recuadro azul):
 
 ![image](https://user-images.githubusercontent.com/87982355/175907224-b8eee91d-17d4-4a08-ba81-b525e5d1a28c.png)
 
+# Configuración de las Pull Requests
+
+Para que las tres Github Actions funcionen, es imprescindible desactivar las opciones de "squash merging" y de "rebase merging".
+
+Para tal efecto, seleccionaremos la opción de "Settings". Seguidamente la opción de "General".
+
+En el apartado de "Pull Requests", seleccionaremos "Allow merge commits" y desactivaremos las opciones de "Allow squash merging" y "Allow rebase merging". Adjunto captura:
+
+![image](https://user-images.githubusercontent.com/87982355/175919331-e7488716-5c1b-4ea1-ab89-422d9afa8f1a.png)
+
+
 # Configuración del "Personal Access Token"
 
 Para que las Github Actions puedan manipular el repositorio, es necesario configurar un "Secret" a nivel de "Actions". 
