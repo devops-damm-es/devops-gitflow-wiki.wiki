@@ -27,4 +27,4 @@ La rama por defecto permite Pull Requests desde las ramas "release/XXX", "develo
 
 En la metodología Gitflow, la rama "develop" siempre debe contener todos los desarrollos de la rama por defecto, junto con el desarrollo pendiente. Y, para poder cumplir esta premisa, cuando se realiza un merge desde "hotfix/XXX" a la rama por defecto, las Github Actions realizan una [[maniobra para poder cumplirla|Recomposición de la rama "develop" cuando se realiza un merge desde la rama "hotfix XXX" hacia la rama por defecto]].
 
-Llegado a este punto, solamente falta la explicación de cómo realizar la configuración de un repositorio de Github.
+Llegado a este punto, solamente falta la explicación de [[cómo realizar la configuración de un repositorio de Github|Ejemplo de configuración de un repositorio de Github]].
