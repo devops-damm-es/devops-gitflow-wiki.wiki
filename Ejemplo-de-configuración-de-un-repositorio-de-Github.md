@@ -30,3 +30,13 @@ Los permisos del "Personal access token" deben ser los siguientes. Adjunto captu
 
 ![image](https://user-images.githubusercontent.com/87982355/175911824-3fb186cd-aae1-440a-a564-d193589d9d8d.png)
 
+# Configuración de las reglas de protección de las ramas
+
+Para acceder a la opción de configuración de las reglas de protección de las ramas, seleccionaremos "Settings". Seguidamente la opción de "Branches". Adjunto captura:
+
+![image](https://user-images.githubusercontent.com/87982355/175916151-75c730a7-c9bd-4ca2-9a9c-da0b3eff36af.png)
+
+Se deberán configurar las siguientes reglas de protección en las siguientes ramas:
+
+## Rama "develop"
+
