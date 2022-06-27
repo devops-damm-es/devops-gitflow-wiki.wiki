@@ -4,10 +4,6 @@ La configuración de las tres Github Actions implica que solamente pueden existi
 
 Por tanto, antes de configurar el repositorio, es necesario renombrar o borrar aquellas ramas que no cumplan con la nomenclatura.
 
-# Añadir Github Actions
-
-TODO:
-
 # Revisión de permisos
 
 Es necesario asegurar que el usuario con el que se accede al repositorio de Github tiene la posibilidad de acceder a la opción de "Settings".
@@ -26,7 +22,6 @@ En el apartado de "Pull Requests", seleccionaremos "Allow merge commits" y desac
 
 ![image](https://user-images.githubusercontent.com/87982355/175919331-e7488716-5c1b-4ea1-ab89-422d9afa8f1a.png)
 
-
 # Configuración del "Personal Access Token"
 
 Para que las Github Actions puedan manipular el repositorio, es necesario configurar un "Secret" a nivel de "Actions". 
@@ -44,6 +39,15 @@ Aparecerá la pantalla de "New secret". Escribiremos "ADMIN_PAT_TOKEN" en la opc
 Los permisos del "Personal access token" deben ser los siguientes. Adjunto captura:
 
 ![image](https://user-images.githubusercontent.com/87982355/175911824-3fb186cd-aae1-440a-a564-d193589d9d8d.png)
+
+# Añadir Github Actions
+
+Las Github Actions son archivos YAML donde se especifica la ejecución de una serie de acciones según el evento que suceda en el repositorio.
+
+Para añadir las tres Github Actions:
+
+* Crear una rama "feature/Add_Github_Actions" a partir de la rama "develop".
+* Añadir los ficheros siguientes a la carpeta raíz ".github/workflows" (Generar las carpetas si no están generadas):
 
 # Configuración de las reglas de protección de las ramas
 
