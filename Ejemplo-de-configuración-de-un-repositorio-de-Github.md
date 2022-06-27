@@ -84,3 +84,22 @@ Se deberán configurar las siguientes reglas de protección en las siguientes ra
 * Include administrators: _No_
 * Allow force pushes: _No_
 * Allow deletions: _No_
+
+## Rama por defecto (normalmente denominada "main" o "master")
+
+* Branch name pattern: _main (o master)_
+* Require a pull request before merging: _Si_
+* Require approvals: _Si_
+* Required number of approvals before merging: _1_
+* Dismiss stale pull request approvals when commits are pushed: _Si_
+* Require review from Code Owners: _No_
+* Require status checks to pass before merging: _Si_
+* Require branches to be up to date before merging: _Si_
+* Search for status checks in the last week for this repository: _Verify Gitflow pull request restriction_
+* Require conversation resolution before merging: _Si_
+* Require signed commits: _No_
+* Require linear history: _No (Desactivado)_
+* Require deployments to succeed before merging: _No_
+* Include administrators: _No_
+* Allow force pushes: _No_
+* Allow deletions: _No_
