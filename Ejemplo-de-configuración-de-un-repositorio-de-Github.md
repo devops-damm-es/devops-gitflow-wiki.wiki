@@ -52,6 +52,11 @@ Para añadir las tres Github Actions:
   * [hotfix-branch-merge.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/hotfix-branch-merge.yml)
   * [pull-request-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/pull-request-restriction.yml)
 
+El resultante final debería quedar así (Adjunto captura de la estructura de ficheros):
+
+![image](https://user-images.githubusercontent.com/87982355/175950506-5dc3d527-3565-4280-aafb-1e48899bf271.png)
+
+
 # Configuración de las reglas de protección de las ramas
 
 Para acceder a la opción de configuración de las reglas de protección de las ramas, seleccionaremos "Settings". Seguidamente la opción de "Branches". Adjunto captura (ejemplo de cómo debería quedar al finalizar la configuración):
