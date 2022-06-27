@@ -1,4 +1,4 @@
-Pasos a seguir para configurar un repositorio de Github
+Pasos a seguir para configurar un repositorio de Github:
 
 # 1. Revisión de la nomenclatura de ramas
 
