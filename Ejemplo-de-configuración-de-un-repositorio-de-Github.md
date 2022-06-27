@@ -4,6 +4,10 @@ La configuración de las tres Github Actions implica que solamente pueden existi
 
 Por tanto, antes de configurar el repositorio, es necesario renombrar o borrar aquellas ramas que no cumplan con la nomenclatura.
 
+# Añadir Github Actions
+
+TODO:
+
 # Revisión de permisos
 
 Es necesario asegurar que el usuario con el que se accede al repositorio de Github tiene la posibilidad de acceder a la opción de "Settings".
