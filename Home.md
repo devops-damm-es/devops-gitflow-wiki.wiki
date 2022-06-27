@@ -3,11 +3,7 @@
 
 Bienvenidos a la Wiki de Damm DevOps Gitflow.
 
-En esta Wiki se explicará la metodología Gitflow a la que obliga el uso combinado de las tres Github Actions:
-
-* [https://github.com/devops-damm-es/branch-naming-restriction](https://github.com/devops-damm-es/branch-naming-restriction)
-* [https://github.com/devops-damm-es/pull-request-restriction](https://github.com/devops-damm-es/pull-request-restriction)
-* [https://github.com/devops-damm-es/hotfix-branch-merge](https://github.com/devops-damm-es/hotfix-branch-merge)
+En esta Wiki se explicará la metodología Gitflow a la que obliga el uso combinado de las tres Github Actions y la configuración en los repositorios de Github.
 
 Para tal efecto, empezaremos explicando brevemente [[qué es Gitflow y en qué casos está recomendado|¿Qué es Gitflow y en qué casos está recomendado?]] (hay mucha información por internet y no merece la pena profundizar) y sus [[beneficios|Beneficios de Gitflow]], siguiendo por, entrando ya en materia, la [[nomenclatura de ramas|Nomenclatura de ramas]] (controladas por las Github Actions).
 
@@ -30,3 +26,5 @@ Y, para ir finalizado, nos queda la rama por defecto (normalmente denominada "ma
 La rama por defecto permite Pull Requests desde las ramas "release/XXX", "develop" o "hotfix/XXX". Esta última, con una serie de [[restricciones|Restricciones de las Pull Requests desde la rama "hotfix/XXX" a la rama por defecto (normalmente denominada "main" o "master")]] gestionadas por las Github Actions.
 
 En la metodología Gitflow, la rama "develop" siempre debe contener todos los desarrollos de la rama por defecto, junto con el desarrollo pendiente. Y, para poder cumplir esta premisa, cuando se realiza un merge desde "hotfix/XXX" a la rama por defecto, las Github Actions realizan una [[maniobra para poder cumplirla|Recomposición de la rama "develop" cuando se realiza un merge desde la rama "hotfix XXX" hacia la rama por defecto]].
+
+Llegado a este punto, solamente falta la explicación de cómo realizar la configuración de un repositorio de Github.
