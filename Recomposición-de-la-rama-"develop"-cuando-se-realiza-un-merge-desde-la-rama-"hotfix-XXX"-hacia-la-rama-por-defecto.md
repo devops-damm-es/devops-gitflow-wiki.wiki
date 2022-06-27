@@ -55,3 +55,5 @@ Y, aún intentado resolver el error desde la rama por defecto hasta la rama de "
 Y, si entramos al detalle de la Github Action "Damm DevOps - Giflow pull request restriction / Verify Giflow pull request restriction (pull_request_restriction)":
 
 ![image](https://user-images.githubusercontent.com/87982355/175046838-70580b1c-5396-47e9-97c9-7e098d58a023.png)
+
+Aparece el mensaje "Pull request is not allowed: Release branch has commits that not in develop branch".
