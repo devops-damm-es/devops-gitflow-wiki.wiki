@@ -116,3 +116,29 @@ Se deberán configurar las siguientes reglas de protección en las siguientes ra
 * Include administrators: _No_
 * Allow force pushes: _No_
 * Allow deletions: _Si_
+
+## Ramas "release/XXX"
+
+* Branch name pattern: _release/**_
+* Require a pull request before merging: _No_
+* Require status checks to pass before merging: _No_
+* Require conversation resolution before merging: _No_
+* Require signed commits: _No_
+* Require linear history: _No (Desactivado)_
+* Require deployments to succeed before merging: _No_
+* Include administrators: _No_
+* Allow force pushes: _No_
+* Allow deletions: _Si_
+
+## Ramas "hotfix/XXX"
+
+* Branch name pattern: _hotfix/**_
+* Require a pull request before merging: _No_
+* Require status checks to pass before merging: _No_
+* Require conversation resolution before merging: _No_
+* Require signed commits: _No_
+* Require linear history: _No (Desactivado)_
+* Require deployments to succeed before merging: _No_
+* Include administrators: _No_
+* Allow force pushes: _No_
+* Allow deletions: _Si_
