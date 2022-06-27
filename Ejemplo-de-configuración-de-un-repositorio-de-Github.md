@@ -32,7 +32,7 @@ Los permisos del "Personal access token" deben ser los siguientes. Adjunto captu
 
 # Configuración de las reglas de protección de las ramas
 
-Para acceder a la opción de configuración de las reglas de protección de las ramas, seleccionaremos "Settings". Seguidamente la opción de "Branches". Adjunto captura:
+Para acceder a la opción de configuración de las reglas de protección de las ramas, seleccionaremos "Settings". Seguidamente la opción de "Branches". Adjunto captura (ejemplo de cómo debería quedar al finalizar la configuración):
 
 ![image](https://user-images.githubusercontent.com/87982355/175916151-75c730a7-c9bd-4ca2-9a9c-da0b3eff36af.png)
 
@@ -40,3 +40,19 @@ Se deberán configurar las siguientes reglas de protección en las siguientes ra
 
 ## Rama "develop"
 
+* Branch name pattern: develop*
+* Require a pull request before merging: Si
+* Require approvals: Si
+* Required number of approvals before merging: 1
+* Dismiss stale pull request approvals when commits are pushed: Si
+* Require review from Code Owners: No
+* Require status checks to pass before merging: Si
+* Require branches to be up to date before merging: Si
+* Search for status checks in the last week for this repository: Verify Gitflow pull request restriction
+* Require conversation resolution before merging: Si
+* Require signed commits: No
+* Require linear history: No (Desactivado)
+* Require deployments to succeed before merging: No
+* Include administrators: No
+* Allow force pushes: No
+* Allow deletions: No
