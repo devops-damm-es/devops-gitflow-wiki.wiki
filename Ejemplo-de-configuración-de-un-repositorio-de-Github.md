@@ -1,10 +1,12 @@
-# Nomenclatura de ramas
+Pasos a seguir para configurar un repositorio de Github
+
+# 1. Revisión de la nomenclatura de ramas
 
 La configuración de las tres Github Actions implica que solamente pueden existir ramas con la nomenclatura anteriormente definida.
 
 Por tanto, antes de configurar el repositorio, es necesario renombrar o borrar aquellas ramas que no cumplan con la nomenclatura.
 
-# Revisión de permisos
+# 2. Revisión de permisos
 
 Es necesario asegurar que el usuario con el que se accede al repositorio de Github tiene la posibilidad de acceder a la opción de "Settings".
 
@@ -12,7 +14,7 @@ Debe aparecer el siguiente icono en el listado de opciones (recuadro azul):
 
 ![image](https://user-images.githubusercontent.com/87982355/175907224-b8eee91d-17d4-4a08-ba81-b525e5d1a28c.png)
 
-# Configuración de las Pull Requests
+# 3. Configuración de las Pull Requests
 
 Para que las tres Github Actions funcionen, es imprescindible desactivar las opciones de "squash merging" y de "rebase merging".
 
@@ -22,7 +24,7 @@ En el apartado de "Pull Requests", seleccionaremos "Allow merge commits" y desac
 
 ![image](https://user-images.githubusercontent.com/87982355/175919331-e7488716-5c1b-4ea1-ab89-422d9afa8f1a.png)
 
-# Configuración del "Personal Access Token"
+# 4. Configuración del "Personal Access Token"
 
 Para que las Github Actions puedan manipular el repositorio, es necesario configurar un "Secret" a nivel de "Actions". 
 
@@ -40,7 +42,7 @@ Los permisos del "Personal access token" deben ser los siguientes. Adjunto captu
 
 ![image](https://user-images.githubusercontent.com/87982355/175911824-3fb186cd-aae1-440a-a564-d193589d9d8d.png)
 
-# Añadir Github Actions
+# 5. Añadir Github Actions
 
 Las Github Actions son archivos YAML donde se especifica la ejecución de una serie de acciones según el evento que suceda en el repositorio.
 
@@ -51,13 +53,12 @@ Para añadir las tres Github Actions:
   * [branch-naming-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/branch-naming-restriction.yml)
   * [hotfix-branch-merge.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/hotfix-branch-merge.yml)
   * [pull-request-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/pull-request-restriction.yml)
+* El resultante final debería quedar así (Adjunto captura de la estructura de ficheros):
+  * ![image](https://user-images.githubusercontent.com/87982355/175950506-5dc3d527-3565-4280-aafb-1e48899bf271.png)
+* Realizar una Pull Request (o un merge directo) con origen "feature/Add_Github_Actions" y destino "develop"
+* Realizar una Pull Request (o un merge directo) con origen "develop" y destino la rama por defecto del repositorio (normalmente denominada "main" o "master").
 
-El resultante final debería quedar así (Adjunto captura de la estructura de ficheros):
-
-![image](https://user-images.githubusercontent.com/87982355/175950506-5dc3d527-3565-4280-aafb-1e48899bf271.png)
-
-
-# Configuración de las reglas de protección de las ramas
+# 6. Configuración de las reglas de protección de las ramas
 
 Para acceder a la opción de configuración de las reglas de protección de las ramas, seleccionaremos "Settings". Seguidamente la opción de "Branches". Adjunto captura (ejemplo de cómo debería quedar al finalizar la configuración):
 
