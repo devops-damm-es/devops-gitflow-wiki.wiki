@@ -48,6 +48,8 @@ Para añadir las tres Github Actions:
 
 * Crear una rama "feature/Add_Github_Actions" a partir de la rama "develop".
 * Añadir los ficheros siguientes a la carpeta raíz ".github/workflows" (Generar las carpetas si no están generadas):
+  * [branch-naming-restriction.yml](https://raw.githubusercontent.com/devops-damm-es/devops-gitflow-wiki/main/.github/workflows/branch-naming-restriction.yml)
+
 
 # Configuración de las reglas de protección de las ramas
 
